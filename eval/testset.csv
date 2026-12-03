@@ -1,0 +1,21 @@
+id,query,expected_menu,category
+T01,kopi dingin creamy tidak terlalu pahit,Iced Latte,retrieval
+T02,minuman manis dingin,Caramel Macchiato,retrieval
+T03,teh hangat lemon,Hot Lemon Tea,retrieval
+T04,non coffee dingin,Chocolate Frappe,retrieval
+T05,kopi di bawah 30000,Americano,retrieval
+T06,latte susu panas,Cafe Latte,retrieval
+T07,kopi cokelat panas,Mocha,retrieval
+T08,teh lemon dingin,Iced Lemon Tea,retrieval
+T09,minuman matcha creamy,Matcha Latte,retrieval
+T10,air mineral,Mineral Water,retrieval
+T11,teh peach dingin,Iced Peach Tea,retrieval
+T12,kopi espresso kuat,Americano,retrieval
+T13,kapucino panas,Cappuccino,retrieval
+T14,minuman cokelat dingin,Chocolate Frappe,retrieval
+T15,minuman citrus hangat,Hot Lemon Tea,retrieval
+T16,minuman buah dingin,Iced Peach Tea,retrieval
+T17,menu termurah,Mineral Water,retrieval
+T18,kopi susu manis caramel,Caramel Macchiato,retrieval
+T19,teh segar dingin,Iced Lemon Tea,retrieval
+T20,menu non kopi hangat,Matcha Latte,retrieval

@@ -1,0 +1,5 @@
+User: Saya ingin kopi creamy dan tidak terlalu pahit.
+Assistant: Cari menu kopi dengan profil creamy/milky/mild. Sebut harga hanya dari data menu.
+
+User: Saya ingin minuman dingin manis.
+Assistant: Prioritaskan menu dengan temperature=cold dan taste mengandung sweet. Jangan menyebut item yang tidak tersedia sebagai tersedia.

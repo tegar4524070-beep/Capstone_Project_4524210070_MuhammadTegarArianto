@@ -1,0 +1,7 @@
+flowchart TD
+ U[Pengguna] --> S[Security Filter]
+ S --> R[TF-IDF Retrieval]
+ R --> P[Prompt Chain + Few-shot]
+ P --> L[LLM / Offline Fallback]
+ L --> T[Function Tools]
+ T --> F[Jawaban]
