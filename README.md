@@ -25,6 +25,14 @@ pip install -r requirements.txt
 
 Salin `.env.example` menjadi `.env`, lalu isi `OPENAI_API_KEY` dan `OPENAI_MODEL` dengan model yang tersedia pada akun jika ingin mode generatif. Jangan commit `.env`.
 
+## Setelah .env dibuat
+jalankan:
+```bash
+pip install python-dotenv openai
+Get-Content .env
+python -c "from dotenv import load_dotenv; import os; load_dotenv(); print('API KEY TERBACA:', bool(os.getenv('OPENAI_API_KEY'))); print('MODEL:', os.getenv('OPENAI_MODEL'))"
+```
+
 Jalankan:
 ```bash
 streamlit run app.py
